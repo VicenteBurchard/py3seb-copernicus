@@ -38,7 +38,7 @@ url: https://ads.atmosphere.copernicus.eu/api
 key: <api_key>
 ```
 and
-```` bash
+``` bash
 .cdsapirc
 url: https://cds.climate.copernicus.eu/api
 key: <api_key>
